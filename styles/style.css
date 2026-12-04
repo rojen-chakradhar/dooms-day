@@ -116,6 +116,10 @@ ul li:hover a {
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  background-image: url(/assets/images/Avengers+Doomsday.webp);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
 h1 {
@@ -132,7 +136,21 @@ h1 {
   line-height: 1.2;
   font-weight: 400;
   text-wrap-style: pretty;
-  color: var(--gray);
+  color: #a7beb4;
+}
+
+.hero p:has(span) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+span {
+  margin-left: 1rem;
+  font-family: doom, sans-serif;
+  font-size: 3rem;
+  font-weight: 500;
 }
 
 .cta {
@@ -164,4 +182,134 @@ h2 {
 .story {
   height: 100dvh;
   width: 100%;
+  padding: 0 5vw;
+  background-image: url(/assets/images/thumb-1920-1415603.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.content:has(h2){
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem;
+  border: 1px solid #8ea39a50;
+  border-radius: 20px;
+  background-color: #32582780;
+}
+
+.content:has(img){
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.content img {
+  height: 80dvh;
+  width: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+.content p {
+  margin-top: 2rem;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  font-weight: 400;
+  text-wrap-style: pretty;
+  color: var(--white);
+}
+
+.cast p {
+  padding: 1rem;
+  border: 1px solid #8ea39a50;
+  border-radius: 20px;
+  background-color: #32582780;
+  margin-top: 2rem;
+  font-size: 1.5rem;
+  line-height: 2;
+  font-weight: 400;
+  text-wrap-style: pretty;
+  color: var(--white);
+}
+
+.cast {
+  height: 100dvh;
+  width: 100%;
+  padding: 5vw;
+  background-image: url(/assets/images/27631.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.plot-sec {
+  height: 100dvh;
+  width: 100%;
+  padding: 5vw 0;
+  background-image: url(/assets/images/bbe7d095-avegenrs-doomsday.webp);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.plot-sec h2 {
+  margin-left: 5vw;
+  margin-bottom: 5rem;
+}
+
+.plot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem 5vw;
+  border-bottom: 1px solid #8ea39a50;
+  background-color: var(--dark-dark-green);
+}
+
+.plot:first-child {
+  border-top: 1px solid #8ea39a50;
+}
+
+.left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 5rem;
+}
+
+h3 {
+  font-family: doom, sans-serif;
+  font-size: 4rem;
+  line-height: 1.2;
+}
+
+.right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.right p {
+  font-size: 1.2rem;
+  line-height: 1.2;
+  font-weight: 400;
+  text-wrap-style: pretty;
+  color: var(--white);
+}
+
+footer {
+  padding: 1rem 5vw;
+  font-size: 1.2rem;
+  text-align: center;
 }

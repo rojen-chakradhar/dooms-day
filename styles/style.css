@@ -84,7 +84,7 @@ nav {
 ul {
   display: flex;
   align-items: center;
-  gap: 4rem;
+  gap: 3rem;
 }
 
 li {
@@ -254,7 +254,7 @@ h2 {
 }
 
 .plot-sec {
-  height: 100dvh;
+  height: max-content;
   width: 100%;
   padding: 5vw 0 0;
   background-image: url(/assets/images/bbe7d095-avegenrs-doomsday.webp);

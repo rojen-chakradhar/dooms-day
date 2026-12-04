@@ -1,8 +1,6 @@
 # DOOMSDAY
 Website of the movie DOOMSDAY.
 
-##### This is not responsive because i couldnt make the images good in smaller devices.
-
 <img src="/assets/images/thumb-1920-1415603.jpg">
 
 ## live:

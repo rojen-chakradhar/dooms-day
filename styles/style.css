@@ -313,3 +313,216 @@ footer {
   font-size: 1.2rem;
   text-align: center;
 }
+
+@media (max-width: 425px) {
+  header {
+    position: absolute;
+    width: 100%;
+    flex-direction: column;
+  }
+  header p {
+    display: none;
+  }
+  ul {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  h1 {
+    font-size: 15vw;
+    margin-bottom: 2rem;
+  }
+  .hero p {
+    width: 80%;
+    text-wrap-style: pretty;
+    font-size: 1rem;
+  }
+  span {
+    font-size: 1.5rem;
+  }
+  .cta {
+    margin-top: 3rem;
+    padding: 0.5rem 2rem;
+    font-size: 1.2rem;
+  }
+  h2 {
+    font-size: 6vw;
+  }
+  .story {
+    height: 100dvh;
+  }
+  .container {
+    position: relative;
+  }
+  .content:has(h2){
+    position: absolute;
+    background-color: #32582750;
+  }
+  .content p {
+    font-size: 1rem;
+  }
+  .cast p {
+    font-size: 1rem;
+  }
+  .plot {
+    padding: 2rem 5vw;
+  }
+  .left {
+    gap: 2rem;
+  }
+  h3 {
+    font-size: 1.2rem;
+  }
+  .right p {
+    font-size: 1rem;
+  }
+  footer {
+    padding: 0.5rem 5vw;
+    font-size: 0.8rem;
+  }
+}
+
+
+@media (max-width: 768px) and (min-width: 426px) {
+  header {
+    position: absolute;
+    width: 100%;
+  }
+  header p {
+    font-size: 1.5rem;
+  }
+  nav {
+    padding: 0.2rem 0.5rem;
+  }
+  .hidden {
+    display: none;
+  }
+  ul li a {
+    padding: 2px 5px;
+    font-size: 1rem;
+  }
+  ul {
+    gap: 10px;
+  }
+  h1 {
+    font-size: 10vw;
+  }
+  .hero p {
+    width: 80%;
+    text-wrap-style: pretty;
+    font-size: 1rem;
+  }
+  span {
+    font-size: 1.5rem;
+  }
+  .cta {
+    margin-top: 3rem;
+    padding: 0.8rem 2rem;
+    font-size: 1.2rem;
+  }
+  h2 {
+    font-size: 6vw;
+  }
+  .story {
+    height: 100dvh;
+  }
+  .container {
+    position: relative;
+  }
+  .content:has(h2){
+    position: absolute;
+    background-color: #32582750;
+  }
+  .content p {
+    font-size: 1rem;
+  }
+  .cast p {
+    font-size: 1rem;
+  }
+  .plot {
+    padding: 2rem 5vw;
+  }
+  .left {
+    gap: 2rem;
+  }
+  h3 {
+    font-size: 1.2rem;
+  }
+  .right p {
+    font-size: 1rem;
+  }
+  footer {
+    padding: 0.5rem 5vw;
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 1300px) {
+  header {
+    position: absolute;
+    width: 100%;
+  }
+  header p {
+    font-size: 1.8rem;
+  }
+  nav {
+    padding: 0.2rem 0.5rem;
+  }
+  ul li a {
+    padding: 2px 5px;
+    font-size: 1.3rem;
+  }
+  ul {
+    gap: 10px;
+  }
+  h1 {
+    font-size: 10vw;
+  }
+  .hero p {
+    width: 60%;
+    text-wrap-style: pretty;
+    font-size: 1.2rem;
+  }
+  span {
+    font-size: 1.5rem;
+  }
+  .cta {
+    margin-top: 3rem;
+    padding: 0.8rem 2rem;
+    font-size: 1.2rem;
+  }
+  h2 {
+    font-size: 6vw;
+  }
+  .story {
+    height: 100dvh;
+  }
+  .container {
+    position: relative;
+  }
+  .content:has(h2){
+    position: absolute;
+    background-color: #32582750;
+  }
+  .content p {
+    font-size: 1.2rem;
+  }
+  .cast p {
+    font-size: 1.2rem;
+  }
+  .plot {
+    padding: 2rem 5vw;
+  }
+  .left {
+    gap: 4rem;
+  }
+  h3 {
+    font-size: 1.2rem;
+  }
+  .right p {
+    font-size: 1rem;
+  }
+  footer {
+    padding: 0.5rem 5vw;
+    font-size: 0.8rem;
+  }
+}

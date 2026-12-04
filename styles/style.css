@@ -256,7 +256,7 @@ h2 {
 .plot-sec {
   height: 100dvh;
   width: 100%;
-  padding: 5vw 0;
+  padding: 5vw 0 0;
   background-image: url(/assets/images/bbe7d095-avegenrs-doomsday.webp);
   background-position: center;
   background-size: cover;
@@ -265,7 +265,7 @@ h2 {
 
 .plot-sec h2 {
   margin-left: 5vw;
-  margin-bottom: 5rem;
+  margin-bottom: 3rem;
 }
 
 .plot {

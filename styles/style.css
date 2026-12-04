@@ -72,7 +72,7 @@ header p {
 }
 
 nav {
-  padding: 0.5rem 1rem;
+  padding: 0.2rem 1rem;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -94,7 +94,7 @@ li {
 }
 
 ul li a {
-  padding: 5px 10px;
+  padding: 2px 10px;
   font-size: 1.2rem;
   font-weight: 500;
   line-height: 1.2;
@@ -223,7 +223,7 @@ h2 {
 
 .content p {
   margin-top: 2rem;
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   line-height: 1.2;
   font-weight: 400;
   text-wrap-style: pretty;
@@ -237,7 +237,7 @@ h2 {
   background-color: #32582780;
   margin-top: 2rem;
   font-size: 1.5rem;
-  line-height: 2;
+  line-height: 1.5;
   font-weight: 400;
   text-wrap-style: pretty;
   color: var(--white);
@@ -290,7 +290,7 @@ h2 {
 
 h3 {
   font-family: doom, sans-serif;
-  font-size: 4rem;
+  font-size: 3rem;
   line-height: 1.2;
 }
 

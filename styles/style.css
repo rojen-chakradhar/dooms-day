@@ -22,41 +22,146 @@ body {
   background-color: #000;
 }
 
+:root {
+  --gray: #8ea39a;
+  --dark-dark-green: #325827;
+  --dark-green: #338639;
+  --green: #41d54b;
+  --white: #ffffff;
+}
+
+body::-webkit-scrollbar {
+  width: 8px;
+  background-color: var(--dark-dark-green);
+}
+
+body::-webkit-scrollbar-thumb {
+  border-radius: 20px;
+  background-color: var(--dark-green);
+}
+
+@font-face {
+  font-family: doom;
+  src: url("/assets/fonts/doOmzday\ FV.ttf");
+}
+
 header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: auto;
+  width: 100dvw;
   display: flex;
   align-items: center;
   justify-content: space-between;
   padding: 1rem 5vw;
+  background-color: #00000050;
 }
 
-header h1 {
-  font-size: 1.5rem;
+header p {
+  font-family: doom, sans-serif;
+  font-size: 2rem;
   font-weight: 500;
+  line-height: 1.2;
   text-transform: capitalize;
+  color: var(--white);
 }
 
 .hidden {
-  font-size: 1.5rem;
-  font-weight: 500;
-  text-transform: capitalize;
   visibility: hidden;
 }
 
 nav {
   padding: 0.5rem 1rem;
-  border: 1px solid #f1f1f1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--gray);
   border-radius: 5px;
+  background-color: #32582780;
 }
 
 ul {
   display: flex;
   align-items: center;
-  gap: 5rem;
+  gap: 4rem;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 ul li a {
+  padding: 5px 10px;
   font-size: 1.2rem;
   font-weight: 500;
+  line-height: 1.2;
   text-transform: capitalize;
+  border: none;
+  border-radius: 5px;
   cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+
+ul li:hover a {
+  background-color: var(--dark-dark-green);
+}
+
+.hero {
+  height: 100dvh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  font-family: doom, sans-serif;
+  font-size: 10vw;
+  line-height: 1.5;
+  font-weight: 900;
+}
+
+.hero p {
+  width: 50%;
+  text-align: center;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  font-weight: 400;
+  text-wrap-style: pretty;
+  color: var(--gray);
+}
+
+.cta {
+  margin-top: 5rem;
+  padding: 1rem 5rem;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1;
+  text-transform: capitalize;
+  border: 1px solid var(--gray);
+  border-radius: 20px;
+  color: var(--white);
+  background-color: var(--dark-dark-green);
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+
+.cta:hover {
+  background-color: var(--dark-green);
+}
+
+h2 {
+  font-family: doom, sans-serif;
+  font-size: 5vw;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.story {
+  height: 100dvh;
+  width: 100%;
 }
